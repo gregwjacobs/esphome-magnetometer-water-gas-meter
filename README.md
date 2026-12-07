@@ -321,6 +321,8 @@ Model | Size | Pulses per gal | Pulses per ft³ | Pulses per L | `volume_per_hal
 55 RCDL | 1" | 58.064 | 434.351 | 15.339 | `0.03444475` gal
 70 RCDL | 1" | 46.752 | 349.726 | 12.350 | `0.04277892` gal
 170 RCDL | 2" | 14.565 | 108.955 | 3.848 | `0.13731548` gal
+Mueller 420 | 5/8" | - | - | 154 | `0.03247` L
+
 
 The 55 and 70 are both 1", so pick the row by the size stamped on the meter, not by the model.
 For another `volume_unit` divide 2 by the matching column: a 25 RCDL in ft³ is `2 / 1484.689` (`0.00134708`), and a 35 RCDL in ft³ is `2 / 947.566` (`0.00211067`).
